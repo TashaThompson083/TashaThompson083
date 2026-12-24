@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good evening, I'm TashaThompson083 🧪
 
-<!--
-**TashaThompson083/TashaThompson083** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code is poetry. Android developer.
 
-Here are some ideas to get you started:
+Good evening, I'm a web developer. Building tools I wish existed. Building with Rust & WebAssembly. Loves swimming and writing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Fun fact:** I still keep a TODO.txt.
+
+**When I'm not coding:** Never far from jazz. Trying to keep the plants alive.
+
+**Daily drivers:** `Dart` · `SQL` · `TypeScript & Node.js` · `Python & FastAPI` · `Python & Django`
+
+**Quick intro:** Android developer · Python & SQL.
+
+**What I'm up to:** Exploring open source; Building a local-first app.
+
+Happy coding!
